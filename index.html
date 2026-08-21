@@ -4,84 +4,117 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>상크모(상경대학 크리스천 모임) - 42주년 기념 아카이브</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Pretendard / Noto Serif KR 폰트 추가 (고급스러운 텍스트 분위기) -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+    
     <style>
+        body { font-family: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif; }
+        .font-serif-kr { font-family: 'Noto Serif KR', serif; }
+        
         .hero-bg { 
-            background: linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)), 
+            background: linear-gradient(180deg, rgba(15, 23, 42, 0.75) 0%, rgba(15, 23, 42, 0.85) 100%), 
                         url('https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1600&q=80'); 
             background-size: cover; 
             background-position: center; 
         }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800">
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-blue-900 selection:text-white">
 
     <!-- 내비게이션 바 -->
-    <nav class="sticky top-0 bg-white/95 backdrop-blur shadow-md z-50">
-        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
-            <h1 class="text-2xl font-bold text-blue-900 tracking-tight">SangKMo <span class="text-xs font-normal text-slate-500">Since 1984</span></h1>
-            <div class="space-x-6 hidden md:flex items-center text-sm font-medium">
-                <a href="#about" class="hover:text-blue-600 transition">소개</a>
-                <a href="#gallery" class="hover:text-blue-600 transition">사진첩</a>
-                <a href="#notice" class="hover:text-blue-600 transition">공지사항</a>
-                <a href="#" class="bg-blue-900 hover:bg-blue-800 text-white px-4 py-2 rounded transition">회원가입</a>
+    <nav class="sticky top-0 bg-white/90 backdrop-blur-md border-b border-slate-100 shadow-sm z-50 transition-all">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <h1 class="text-xl md:text-2xl font-bold text-slate-900 tracking-tight flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-blue-900 inline-block"></span>
+                Sancmo <span class="text-xs font-semibold px-2 py-0.5 bg-slate-100 text-slate-500 rounded-full tracking-normal">Since 1984</span>
+            </h1>
+            <div class="space-x-8 hidden md:flex items-center text-sm font-medium text-slate-600">
+                <a href="#about" class="hover:text-blue-900 transition-colors">소개</a>
+                <a href="#history" class="hover:text-blue-900 transition-colors">연혁</a>
+                <a href="#gallery" class="hover:text-blue-900 transition-colors">사진첩</a>
+                <a href="#notice" class="hover:text-blue-900 transition-colors">공지사항</a>
+                <a href="#" class="bg-blue-900 hover:bg-slate-900 text-white px-5 py-2.5 rounded-full font-semibold shadow-sm hover:shadow transition-all duration-200">회원가입</a>
             </div>
         </div>
     </nav>
 
     <!-- 히어로 섹션 -->
-    <header class="hero-bg h-[520px] flex items-center justify-center text-center text-white px-4">
-        <div>
-            <p class="text-lg md:text-xl mb-3 font-normal text-blue-100">"연세 상경의 뜰에서 시작된 42년의 기도"</p>
-            <h2 class="text-4xl md:text-5xl font-extrabold mb-8 tracking-tight">상경대학 크리스천 모임</h2>
-            <a href="#about" class="inline-block border-2 border-white px-8 py-3 rounded hover:bg-white hover:text-blue-900 transition font-medium">기록 보기</a>
+    <header class="hero-bg h-[560px] flex items-center justify-center text-center text-white px-4 relative overflow-hidden">
+        <div class="max-w-3xl mx-auto space-y-6 relative z-10">
+            <p class="text-lg md:text-xl font-serif-kr text-blue-200/90 tracking-wide">"연세 상경의 뜰에서 시작된 42년의 기도"</p>
+            <h2 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight text-white">상경대학 크리스천 모임</h2>
+            <div class="pt-4">
+                <a href="#about" class="inline-block border border-white/40 bg-white/10 backdrop-blur-sm px-9 py-3.5 rounded-full text-white font-medium hover:bg-white hover:text-slate-900 transition-all duration-300 shadow-lg">기록 보기</a>
+            </div>
         </div>
     </header>
 
-    <!-- 설립의 초심 -->
-    <section id="about" class="max-w-4xl mx-auto py-20 px-4">
-        <div class="text-center mb-10">
-            <h3 class="text-3xl font-bold border-b-2 border-blue-900 inline-block pb-2">설립의 초심</h3>
+    <!-- 설립의 초심 섹션 -->
+    <section id="about" class="max-w-4xl mx-auto py-24 px-6">
+        <div class="text-center mb-12">
+            <span class="text-xs font-bold text-blue-900 uppercase tracking-widest bg-blue-50 px-3 py-1 rounded-full">About Us</span>
+            <h3 class="text-3xl font-bold text-slate-900 mt-3 font-serif-kr">설립의 초심</h3>
+            <div class="w-8 h-0.5 bg-blue-900 mx-auto mt-4"></div>
         </div>
-        <div class="bg-white p-8 rounded-lg shadow-sm border-l-4 border-blue-900">
-            <p class="text-lg leading-relaxed mb-6 font-normal text-slate-700">
+        
+        <div class="bg-white p-10 md:p-12 rounded-2xl shadow-xl shadow-slate-200/60 border border-slate-100 relative overflow-hidden">
+            <div class="absolute -right-4 -bottom-4 w-32 h-32 bg-blue-50/50 rounded-full pointer-events-none"></div>
+            <p class="text-lg md:text-xl leading-relaxed text-slate-700 mb-6 font-serif-kr font-normal relative z-10">
                 "42년 전, 성경 공부와 기도 모임으로 출발한 상경대학 크리스천 모임이 이렇듯 성장한 것은 하나님의 은혜입니다."
             </p>
-            <p class="text-right font-bold text-slate-600">- 설립자 이흥훈 목사님</p>
+            <p class="text-right font-semibold text-slate-500 relative z-10">— 설립자 이흥훈 목사님</p>
         </div>
     </section>
 
-    <!-- 사진첩 -->
-    <section id="gallery" class="bg-slate-100 py-20">
-        <div class="max-w-6xl mx-auto px-4 text-center">
-            <h3 class="text-3xl font-bold mb-12">기억의 기록 (사진첩)</h3>
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div class="bg-white p-3 rounded-lg shadow hover:shadow-md hover:-translate-y-1 transition duration-200">
-                    <div class="bg-slate-200 h-48 mb-3 rounded flex items-center justify-center text-slate-400 text-sm">
-                        [사진 이미지 1]
+    <!-- 사진첩 섹션 -->
+    <section id="gallery" class="bg-slate-100/70 py-24 border-y border-slate-200/60">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <span class="text-xs font-bold text-blue-900 uppercase tracking-widest bg-blue-100/60 px-3 py-1 rounded-full">Archive</span>
+            <h3 class="text-3xl font-bold text-slate-900 mt-3 mb-16 font-serif-kr">기억의 기록 (사진첩)</h3>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- 카드 1 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-slate-200/60 text-left">
+                    <div class="bg-slate-200 h-52 flex items-center justify-center text-slate-400 font-medium group-hover:bg-slate-300/80 transition-colors">
+                        <svg class="w-10 h-10 stroke-slate-400" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
                     </div>
-                    <p class="font-medium text-slate-700">1980년대 초기 예배 모습</p>
+                    <div class="p-5">
+                        <p class="font-semibold text-slate-800 text-base">1980년대 초기 예배 모습</p>
+                    </div>
                 </div>
-                <div class="bg-white p-3 rounded-lg shadow hover:shadow-md hover:-translate-y-1 transition duration-200">
-                    <div class="bg-slate-200 h-48 mb-3 rounded flex items-center justify-center text-slate-400 text-sm">
-                        [사진 이미지 2]
+
+                <!-- 카드 2 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-slate-200/60 text-left">
+                    <div class="bg-slate-200 h-52 flex items-center justify-center text-slate-400 font-medium group-hover:bg-slate-300/80 transition-colors">
+                        <svg class="w-10 h-10 stroke-slate-400" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
                     </div>
-                    <p class="font-medium text-slate-700">김동훈 교수님과 함께한 MT</p>
+                    <div class="p-5">
+                        <p class="font-semibold text-slate-800 text-base">김동훈 교수님과 함께한 MT</p>
+                    </div>
                 </div>
-                <div class="bg-white p-3 rounded-lg shadow hover:shadow-md hover:-translate-y-1 transition duration-200">
-                    <div class="bg-slate-200 h-48 mb-3 rounded flex items-center justify-center text-slate-400 text-sm">
-                        [사진 이미지 3]
+
+                <!-- 카드 3 -->
+                <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border border-slate-200/60 text-left">
+                    <div class="bg-slate-200 h-52 flex items-center justify-center text-slate-400 font-medium group-hover:bg-slate-300/80 transition-colors">
+                        <svg class="w-10 h-10 stroke-slate-400" fill="none" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
                     </div>
-                    <p class="font-medium text-slate-700">이경준 목사님 고별 설교</p>
+                    <div class="p-5">
+                        <p class="font-semibold text-slate-800 text-base">이경준 목사님 고별 설교</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 푸터 -->
-    <footer class="bg-blue-900 text-white py-10 text-center">
-        <p class="mb-2 font-medium">연세대학교 상경대학 크리스천 모임 (상크모)</p>
-        <p class="text-sm text-blue-300">© 2026 Sancmo Archive. All rights reserved.</p>
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 space-y-3">
+            <p class="font-semibold text-slate-200 text-base">연세대학교 상경대학 크리스천 모임 (상크모)</p>
+            <p class="text-xs text-slate-500 tracking-wider">© 2026 Sancmo Archive. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
